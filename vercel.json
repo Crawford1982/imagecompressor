@@ -2,9 +2,29 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "privateimagecompressor.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "privateimagecompressor.com"
+        }
+      ],
       "destination": "https://www.privateimagecompressor.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/pic-article-13-local-image-compressor.html",
+      "destination": "/pic-article-2-compress-without-uploading.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/pic-article-14-make-picture-file-smaller.html",
+      "destination": "/pic-article-9-reduce-file-size.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/pic-article-15-image-compressor-alternatives.html",
+      "destination": "/pic-article-12-best-image-compressors.html",
+      "statusCode": 301
     }
   ]
 }

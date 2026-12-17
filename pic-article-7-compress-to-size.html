@@ -152,19 +152,23 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 <div class="hero"><div class="hero-inner">
   <div class="hero-badge">🎯 Precise Compression</div>
   <h1>How to Compress an Image to 100KB, 200KB or Any Target Size</h1>
-  <p class="hero-sub">Whether you're hitting an upload limit, meeting an email restriction, or preparing images for a form, this guide gives you the exact quality settings to reach your target — privately, without uploading anything.</p>
+  <p class="hero-sub">Whether you're hitting an upload limit, meeting an email restriction, or preparing images for a form, this guide gives you how to test quality settings against your target — privately, without uploading anything.</p>
   <div class="hero-meta"><span>📅 March 2026</span><span>⏱ 6 min read</span></div>
 </div></div>
 
 <div class="page-wrap"><div class="article-layout">
 <article class="prose">
+<p><a href="/">Check the new size as you adjust quality →</a></p>
 
+<h2>Check the bytes before submitting</h2>
+<p>The display divides bytes by 1,024 and rounds. A form can instead interpret 100 KB as 100,000 bytes. Even 99 KB on this display can mean 101,376 bytes. For decimal limits of 100,000, 200,000 and 500,000 bytes, try displayed values below 97, 195 and 488 KB respectively. Verify the downloaded byte count in file properties, especially if the rule says “less than”.</p>
+<p>Find the sharpest version that passes. If 80% is too big and 60% works, test 70% from the original. Keep narrowing the gap and inspect the file after each change. No slider position guarantees a particular size. If the image is unreadable, check whether you can reduce the dimensions in an editor first. For a file that meets the limit but still fails, <a href="/photo-rejected-online-form.html">check the other upload rules</a>.</p>
 <h2 id="why-target-size">Why You Need a Specific File Size</h2>
 <p>Specific file size requirements come up more often than you'd think:</p>
 <ul>
   <li><strong>Online forms and portals</strong> — many government, visa, and professional registration forms limit uploads to 100KB or 200KB per photo.</li>
   <li><strong>Email attachments</strong> — keeping individual images under 200–300KB means you can attach multiple without hitting provider limits.</li>
-  <li><strong>Website performance</strong> — Google's Core Web Vitals guidance recommends most images be under 200KB; hero images under 500KB.</li>
+  <li><strong>Website performance</strong> — choose a budget based on the page, the image dimensions and how quickly the image needs to appear.</li>
   <li><strong>CV/resume photos</strong> — recruitment platforms often cap profile photo uploads at 100KB.</li>
   <li><strong>ID and passport photos</strong> — many online application systems have strict file size limits alongside pixel dimension requirements.</li>
 </ul>
@@ -172,27 +176,23 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 
 <h2 id="how-size-relates-to-quality">How Quality Settings Map to File Size</h2>
 <p>When you compress a JPEG or WebP image, you're trading some image detail for a smaller file. The relationship isn't perfectly linear — highly detailed images (lots of texture, fine patterns, busy backgrounds) compress less efficiently than simple images (large flat colour areas, clean portraits against plain backgrounds).</p>
-<p>That said, here are reliable starting points for a typical smartphone photo or photograph at standard web dimensions (1200–2000px wide):</p>
+<p>Try these tests from the same original. Stop at the highest quality that meets your limit and passes a visual check.</p>
 
 <div class="table-wrap">
   <table>
-    <thead>
-      <tr><th>Quality Setting</th><th>Approx. JPEG Size (typical photo)</th><th>Visual Quality</th><th>Best for</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><strong>90–95%</strong></td><td>800KB – 2MB</td><td>Near-lossless</td><td>Print, archiving, high-res web</td></tr>
-      <tr><td><strong>80–89%</strong></td><td>300KB – 800KB</td><td>Excellent</td><td>Website hero images, portfolios</td></tr>
-      <tr><td><strong>70–79%</strong></td><td>150KB – 350KB</td><td>Very good</td><td>General web, email, social media</td></tr>
-      <tr><td><strong>60–69%</strong></td><td>80KB – 200KB</td><td>Good</td><td>Thumbnails, form uploads, email</td></tr>
-      <tr><td><strong>50–59%</strong></td><td>50KB – 120KB</td><td>Acceptable</td><td>Strict upload limits, previews</td></tr>
-      <tr><td><strong>Below 50%</strong></td><td>Under 80KB</td><td>Noticeable artefacts</td><td>Only when no other option</td></tr>
-    </tbody>
+    <thead><tr><th>Test</th><th>Starting quality</th><th>Inspect</th><th>Next step</th></tr></thead>
+<tbody><tr><td>Portrait</td><td>90%</td><td>Hair and eyes</td><td>Lower gradually if too large</td></tr>
+<tr><td>Landscape</td><td>80%</td><td>Leaves and sky</td><td>Watch for blocks and bands</td></tr>
+<tr><td>Thumbnail</td><td>70%</td><td>Subject outline</td><td>View at display size</td></tr>
+<tr><td>Scanned form</td><td>90%</td><td>Fine print</td><td>Check every field</td></tr>
+<tr><td>Screenshot</td><td>90%</td><td>Coloured text</td><td>Keep PNG if clearer</td></tr>
+<tr><td>Oversized photo</td><td>60%</td><td>Fine detail</td><td>Resize first if too soft</td></tr></tbody>
   </table>
 </div>
 
 <div class="callout callout-amber">
   <div class="callout-title">⚠️ PNG Files Are Different</div>
-  <p>PNG is a lossless format — quality sliders don't reduce PNG file size in the same way. If you need to hit a small target size with a PNG, convert it to JPEG first. Photographs saved as PNG are often 5–10x larger than their JPEG equivalent at the same pixel dimensions.</p>
+  <p>PNG is a lossless format — quality sliders don't reduce PNG file size in the same way. If you need to hit a small target size with a PNG, convert it to JPEG first. Keep the PNG if you need transparency or the form requires it.</p>
 </div>
 
 <h2 id="quick-reference">Quick Reference: Target Size → Quality Setting</h2>
@@ -268,29 +268,24 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 
 <h2 id="when-quality-isnt-enough">When Quality Reduction Alone Isn't Enough</h2>
 <p>Sometimes you need to hit a very small target — say 50KB — with an image that was originally a 12-megapixel phone photo at 4000px wide. At that original size, even aggressive compression may not reach your target without unacceptable quality loss.</p>
-<p>The solution: <strong>resize the image dimensions first</strong>, then compress. For a 100KB target, try reducing to 800–1000px wide first. The file size scales with pixel count, so halving the width roughly quarters the file size before compression even begins.</p>
+<p>The solution: <strong>resize the image dimensions first</strong>, then compress. For a 100KB target, try reducing to 800–1000px wide first. Halving both dimensions quarters the number of pixels. The reduction in bytes depends on the picture.</p>
 
 <div class="callout callout-blue">
-  <div class="callout-title">💡 Dimension-to-Size Rule of Thumb</div>
-  <p>A JPEG photo at 75% quality produces roughly:</p>
-  <ul>
-    <li><strong>3000px wide →</strong> ~600–900KB</li>
-    <li><strong>2000px wide →</strong> ~250–450KB</li>
-    <li><strong>1200px wide →</strong> ~100–200KB</li>
-    <li><strong>800px wide →</strong> ~50–100KB</li>
-  </ul>
+  <div class="callout-title">💡 Check a landscape photo before exporting</div>
+<p>For a 4:3 image, these are example dimensions with the proportions preserved:</p>
+<ul><li>3,200 × 2,400 for the source</li><li>1,600 × 1,200 for a half-width copy</li><li>800 × 600 for a quarter-width copy</li><li>400 × 300 for a small preview</li></ul>
   <p>If your tool only needs to display a small image (e.g. a form avatar or thumbnail), there's no reason to keep large dimensions — resize down, then compress.</p>
 </div>
 
-<h2 id="use-cases">Common Requirements and Recommended Settings</h2>
+<h2 id="use-cases">Example budgets and starting settings</h2><p>These are practice targets. Check the recipient’s instructions, especially for identity documents.</p>
 
 <div class="table-wrap">
   <table>
     <thead>
-      <tr><th>Use Case</th><th>Max Size</th><th>Recommended Quality</th><th>Recommended Format</th></tr>
+      <tr><th>Use Case</th><th>Example budget</th><th>Recommended Quality</th><th>Recommended Format</th></tr>
     </thead>
     <tbody>
-      <tr><td>Passport / ID photo upload</td><td>50–100KB</td><td>55–65%</td><td>JPG</td></tr>
+      <tr><td>Profile picture</td><td>50–100KB</td><td>55–65%</td><td>JPG</td></tr>
       <tr><td>CV / resume headshot</td><td>100–200KB</td><td>65–72%</td><td>JPG</td></tr>
       <tr><td>Email attachment (photo)</td><td>200–300KB</td><td>72–78%</td><td>JPG</td></tr>
       <tr><td>Website blog image</td><td>150–300KB</td><td>75–82%</td><td>WebP or JPG</td></tr>
@@ -302,23 +297,23 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </div>
 
 <h2 id="png-to-jpg">Can't Hit the Target? Convert PNG to JPG</h2>
-<p>PNG files use lossless compression, which means quality settings affect them very differently from JPEGs. A screenshot or graphic saved as PNG might be 2–3MB, and no amount of "PNG compression" will get it to 100KB without destroying the image.</p>
-<p>The fix: convert it to JPEG. Private Image Compressor handles this automatically — if you upload a PNG and download as a compressed JPEG, the size reduction is dramatic. A 2MB PNG screenshot often becomes a 150–300KB JPEG at 80% quality with no perceptible visual change at screen resolution.</p>
-
+<p>Try JPG on an opaque photograph stored as PNG. If it has a transparent background, choose a solid background in an editor first. The JPEG will have no transparent pixels.</p>
+<p>For software captures compare the original with the downloaded result. If type is hard to read, follow the <a href="/png-screenshot-text-blurry.html">screenshot guide</a> before reducing quality further.</p>
 <h2 id="faq">Frequently Asked Questions</h2>
 
 <h3>How do I compress an image to exactly 100KB?</h3>
-<p>Upload your image to <a href="/">privateimagecompressor.com</a> and use the quality slider while watching the Live Stats. For a typical photo, start at 60% quality. If the size is still above 100KB, reduce further. If the image is very large-dimensioned (above 2000px wide), consider resizing it first — that will make hitting 100KB much easier without quality loss.</p>
+<p>The <a href="/">compressor</a> shows the encoded size for each quality setting. It cannot promise exactly 100 KB. If the form gives a maximum, aim just below it. A single step on the slider may jump across the exact value. Check the size of the downloaded copy in bytes.</p>
 
 <h3>Why can't I compress my image below a certain size?</h3>
 <p>Every image has a compression floor — the minimum file size before quality becomes visibly poor. Very complex images (dense patterns, lots of fine detail) compress less efficiently. If you're stuck above your target at low quality settings, resize the image to smaller pixel dimensions first, then compress.</p>
 
 <h3>Is it better to compress JPG or convert PNG to JPG?</h3>
-<p>For photographs, JPEG is almost always better for hitting small file sizes. PNG is ideal for graphics, logos, and screenshots — but for photographs, a JPEG at 75% quality is typically 60–80% smaller than the same image saved as PNG, with nearly identical visual quality at screen sizes.</p>
+<p>Use the original photograph as your source. If it is already JPG, changing it to PNG first cannot recover detail. If it is PNG, try a JPG export and compare fine edges. Preserve the original for transparent graphics.</p>
 
 <h3>How do I compress an image for a government form?</h3>
-<p>Government forms often require images under 50–100KB at specific pixel dimensions (commonly 600×600 or 413×531 for passport-style photos). Resize to the required dimensions first, then compress using the quality slider until you hit the file size limit. Save as JPG for the smallest result.</p>
+<p>Use the current instructions on the form. Check whether editing is allowed, whether the photo must come from a particular source and whether the limit includes a minimum size. If the form specifies dimensions, prepare those first and keep a copy before compression.</p>
 
+<p><a href="/photo-rejected-online-form.html">Why is my photo rejected when it is under 200 KB?</a></p>
 </article>
 
 <aside class="sidebar">

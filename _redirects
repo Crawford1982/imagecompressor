@@ -1,3 +1,6 @@
 # Netlify: send apex to canonical www host
 https://privateimagecompressor.com/*  https://www.privateimagecompressor.com/:splat  301!
 http://privateimagecompressor.com/*   https://www.privateimagecompressor.com/:splat  301!
+/pic-article-13-local-image-compressor.html  /pic-article-2-compress-without-uploading.html  301
+/pic-article-14-make-picture-file-smaller.html  /pic-article-9-reduce-file-size.html  301
+/pic-article-15-image-compressor-alternatives.html  /pic-article-12-best-image-compressors.html  301
